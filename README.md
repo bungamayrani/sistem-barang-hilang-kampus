@@ -12,12 +12,10 @@ Proyek akhir Matematika Diskrit: penerapan **Himpunan, Relasi, dan Logika Matema
 Barang yang hilang di kampus sulit dicari karena informasi barang temuan tidak terpusat. Program ini mencocokkan laporan kehilangan dengan barang temuan secara otomatis dan menampilkan kandidat yang cocok.
 
 ## Cara Menjalankan
-
-Kebutuhan: Python 3. Tidak perlu menginstal library tambahan.
-
 ```
 python sistem_pencarian_barang_kampus.py
 ```
+Jika perintah di atas tidak berhasil, gunakan `python3 sistem_pencarian_barang_kampus.py`.
 
 ## Menu Program
 
