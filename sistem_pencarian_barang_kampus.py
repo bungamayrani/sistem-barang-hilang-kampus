@@ -1,6 +1,6 @@
 """
 SISTEM PENCARIAN BARANG HILANG DAN BARANG TEMUAN DI LINGKUNGAN KAMPUS
-Versi 3 - penerapan Himpunan, Relasi, dan Logika Matematika (Matematika Diskrit)
+Penerapan Himpunan, Relasi, dan Logika Matematika (Matematika Diskrit)
 
 MENU:
 1. Cari barang (buat laporan kehilangan)
